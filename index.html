@@ -83,11 +83,11 @@
             <header>
                 <h1>
                     <a href="." class="home-link">
-                        <span class="highlight">Play</span>list Length Calculator
+                        <span class="highlight">YouTube</span> Playlist Length Calculator
                     </a>
                 </h1>
                 <div class="separator"></div>
-                <p>Find out the total length of any YouTube playlist instantly.</p>
+                <p>See how long your playlist takes at your speed. Choose the videos you still need to watch.</p>
             </header>
 
             <div class="card input-card">
@@ -178,10 +178,51 @@
             </div>
         </div>
     </main>
+
+    <section class="product-guide" aria-labelledby="guideTitle">
+        <div class="guide-grid">
+            <div class="guide-panel">
+                <h2 id="guideTitle">Plan your next watch session</h2>
+                <ol class="guide-steps">
+                    <li><strong>Paste a YouTube link.</strong> Use a playlist or a single video, then select Calculate Duration.</li>
+                    <li><strong>Set your playback speed.</strong> Drag the slider or select the speed value to enter a custom speed.</li>
+                    <li><strong>Choose what to watch.</strong> Open Manage Videos to remove videos from the total and update your estimated finish time.</li>
+                </ol>
+            </div>
+            <div class="guide-panel extension-guide">
+                <h2>Calculate from YouTube</h2>
+                <p>Open a playlist in desktop Chrome and use our extension to calculate its duration without copying the link.</p>
+                <a class="store-link" href="https://chromewebstore.google.com/detail/youtube-playlist-calculat/ecdjlbdgjnlmjhmdllgnfakocdcpaieg" target="_blank" rel="noopener">View Chrome extension <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"></path></svg></a>
+                <p class="guide-note">For desktop Chrome. On your phone, use the calculator above.</p>
+                <p class="guide-note">Published by the owner of ytplaylistcalculator.com. See publisher details in the Chrome Web Store.</p>
+            </div>
+        </div>
+
+        <div class="guide-faq" aria-labelledby="faqTitle">
+            <h2 id="faqTitle">Questions about playlist duration</h2>
+            <details>
+                <summary>How does playback speed change the total?</summary>
+                <p>Watch time is the selected video duration divided by playback speed. A 90-minute playlist takes 60 minutes at 1.5x, assuming continuous playback.</p>
+            </details>
+            <details>
+                <summary>Can I calculate only the videos I have left?</summary>
+                <p>Yes. After calculating, open Manage Videos and deselect the videos you have already watched. The total and estimated finish time update for your selection.</p>
+            </details>
+            <details>
+                <summary>Why can the total differ from my actual watch time?</summary>
+                <p>The calculation uses the video durations returned by YouTube. Videos that YouTube does not return, such as private or deleted entries, are not included. Ads, breaks and buffering are not included in the finish-time estimate.</p>
+            </details>
+            <details>
+                <summary>Can I calculate a YouTube Mix?</summary>
+                <p>Auto-generated YouTube Mix playlists are not supported. Use a standard playlist, or calculate an individual video instead.</p>
+            </details>
+        </div>
+    </section>
+
     <footer class="site-footer">
         <div class="footer-content">
             <p class="copyright">
-                © 2026 <strong>ytplaylistcalculator</strong>. All rights reserved.
+                © 2026 <strong>YTPlaylistCalculator</strong>. All rights reserved.
             </p>
             
             <div class="footer-links">
@@ -205,7 +246,7 @@
         </div>
     </footer>
 
-    <a href="https://chromewebstore.google.com/detail/ecdjlbdgjnlmjhmdllgnfakocdcpaieg" id="extensionPromoBtn" class="extension-promo" target="_blank" title="Download our Chrome Extension">
+    <a href="https://chromewebstore.google.com/detail/youtube-playlist-calculat/ecdjlbdgjnlmjhmdllgnfakocdcpaieg" id="extensionPromoBtn" class="extension-promo" target="_blank" rel="noopener" aria-label="View our Chrome extension in the Chrome Web Store" title="Open our Chrome extension in the Chrome Web Store">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M12 2a2 2 0 0 1 2 2v1h5a2 2 0 0 1 2 2v5h-1a2 2 0 0 0 0 4h1v5a2 2 0 0 1-2 2h-5v-1a2 2 0 0 0-4 0v1H5a2 2 0 0 1-2-2v-5h1a2 2 0 0 0 0-4H3V7a2 2 0 0 1 2-2h5V4a2 2 0 0 1 2-2z"></path>
             </svg>

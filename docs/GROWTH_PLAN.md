@@ -1,5 +1,13 @@
 # Trafik ve marka geliştirme planı
 
+## 3 Aralık 2026 uygulama durumu
+
+Bekleyen PR #19, mevcut İngilizce ürünün sunumunu tamamlamak üzere genişletildi: SEO metaverisine ek olarak kısa kullanım adımları, dört SSS, webden masaüstü Chrome eklentisine açık yönlendirme ve tutarlı site adı. Statik içerik mevcut kod davranışını açıklar; yeni sorgu veya sıralama fırsatı keşfedildiği iddiası içermez.
+
+[Mağaza paketi](STORE_LISTING.md), aktarılmaya hazır İngilizce metni ve güncel popup ile hazırlanmış üç örnek görseli içerir. Mağaza paneline kaydetme/yayın yapılmadı. Bu paket yeni Analytics olayı veya ek dil eklemez. Sonraki sorgu/ülke öncelikleri için aşağıdaki başlangıç verisi hâlâ gerekli; kullanıcıdan son üç ayın toplam tıklama/gösterim ve ilk beş sorgusu istendi.
+
+---
+
 27 Kasım 2026. Başlangıç kodu: `347436923984342b00b2bbed93b50c147e8e1619`.
 
 ## Amaç ve ilk kapsam

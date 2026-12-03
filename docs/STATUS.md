@@ -1,5 +1,15 @@
 # Proje durumu
 
+## 3 Aralık 2026 — İngilizce sunum ve eklenti mağaza paketi
+
+- Kullanıcının geliştirmelere devam talebiyle, bekleyen SEO PR #19 (`codex/seo-foundation`, önceki baş `a843255`) üzerinde çalışıldı. Main başlangıcı `3474369`; rakip veya yinelenen PR açılmadı.
+- Başlık, canonical, Open Graph/Twitter bilgisi ve WebSite JSON-LD temeli korundu. Görünen H1'e YouTube bağlamı eklendi; footer site adı YTPlaylistCalculator ile tutarlı hale getirildi.
+- Hesaplama düzeninin dışında statik kullanım adımları, dört native details/summary SSS ve masaüstü Chrome eklentisine bağlantı eklendi. Mobil kullanıcıya web hesaplayıcısını kullanabileceği açıklandı. Yeni CSS bu bölüme kapsamlandı; hesaplama JavaScript'i değiştirilmedi.
+- Mevcut eklenti kimliğiyle mağaza bağlantıları tutarlı hale getirildi; yeni sekmede açılan yönlendirmeye noopener ve erişilebilir ad eklendi. Yayıncı ayrıntıları doğrudan mağazada incelenebiliyor; Google/YouTube ortaklığı veya Featured rozeti iddiası eklenmedi.
+- `docs/STORE_LISTING.md`, mevcut 1.1.0 özellikleriyle karşılaştırılmış İngilizce kısa/uzun açıklamayı ve üç 1280×800 PNG'yi içeriyor. Görseller gerçek popup HTML/JS'iyle ve açıkça etiketlenen örnek verilerle oluşturuldu. Eklenti ürünü veya manifest değişmedi; mağaza paneline hiçbir içerik kaydedilmedi.
+- Doğrulama: **42 frontend / 48 backend testi başarılı**; backend'de pip check ve deprecation uyarılarını hata sayan koşu başarılı. Chromium 158 ile 320, 390, 768 ve 1440 piksel genişliklerde hesaplama, 1.5x hız, video seçimi, SSS ve taşma kontrolleri geçti. Tarayıcı sayfa hatası yok; tüm API/Chrome sekme/depolama yanıtları taklit edildi. Gerçek YouTube kotası kullanılmadı.
+- Sınırlar: Gerçek telefon/Safari, kurulu eklenti, Chrome Web Store panel önizlemesi, Search Console/Analytics hesabı ve trafik etkisi doğrulanmadı. Yeni Analytics olayı eklenmedi. Main'e birleştirme ve canlı yayın yapılmadı. Sıradaki iş kullanıcıdan istenen Search Console başlangıç verisiyle ilk üç önceliği seçmek.
+
 ## Trafik ve marka çalışmaları yeniden başladı; ilk SEO paketi — 27 Kasım 2026
 
 - Kullanıcı bu sohbette trafik/marka geliştirme planını başlatmayı onayladı. Bu kapsam önceki genel durdurma kararını kaldırır; çoklu dil paketini geri getirme, main'e birleştirme veya canlı yayın yetkisi verilmedi.
