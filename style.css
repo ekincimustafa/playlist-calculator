@@ -234,6 +234,38 @@ button:disabled { background-color: #ccc; cursor: wait; transform: none; }
 .video-list::-webkit-scrollbar-thumb { background: #ced4da; border-radius: 4px; }
 .video-list::-webkit-scrollbar-thumb:hover { background: #adb5bd; }
 
+/* Static help content stays outside the calculator's expanding layout. */
+.product-guide {
+    width: 100%;
+    max-width: 1000px;
+    margin: 40px auto;
+    font-size: 0.95rem;
+    line-height: 1.65;
+}
+.guide-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 20px; }
+.guide-panel { min-width: 0; padding: 28px; border: 1px solid #e1e5e9; border-radius: 16px; background: #fff; }
+.product-guide h2 { margin: 0 0 16px; color: #111; font-size: 1.2rem; line-height: 1.35; }
+.guide-steps { margin: 0; padding-left: 22px; }
+.guide-steps li + li { margin-top: 12px; }
+.guide-panel p { margin: 0 0 16px; }
+.store-link {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    box-sizing: border-box; max-width: 100%; min-height: 44px; padding: 10px 16px;
+    border-radius: 8px; background: #111; color: #fff; font-weight: 600; text-decoration: none;
+}
+.store-link:hover { background: #333; }
+.store-link:focus-visible, .guide-faq summary:focus-visible { outline: 3px solid #b42318; outline-offset: 4px; }
+.guide-panel .guide-note { margin: 14px 0 0; color: #495057; font-size: 0.82rem; overflow-wrap: anywhere; }
+.guide-faq { margin-top: 28px; }
+.guide-faq details { border-bottom: 1px solid #dce1e6; padding: 0 4px; }
+.guide-faq summary { padding: 16px 0; cursor: pointer; font-weight: 600; }
+.guide-faq details p { margin: 0 0 18px; color: #495057; }
+@media (max-width: 768px) {
+    .guide-grid { grid-template-columns: 1fr; }
+    .guide-panel { padding: 22px; }
+    .product-guide { margin: 32px auto; }
+}
+
 .site-footer {
     width: 100%; padding: 30px 20px; margin-top: auto; text-align: center;
     color: #6c757d; font-size: 0.9rem; border-top: 1px solid #e9ecef; background-color: #f8f9fa; 
