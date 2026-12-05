@@ -547,3 +547,15 @@ button:disabled { background-color: #ccc; cursor: wait; transform: none; }
         max-width: calc((100vw - 48px) / 2);
     }
 }
+
+/* The video list spans a separate row; it must never shrink the result columns. */
+@media (min-width: 901px) {
+    .main-wrapper.expanded {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+    .main-wrapper.expanded .video-list-section {
+        grid-column: 1 / -1;
+        justify-self: center;
+    }
+}
