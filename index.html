@@ -1,15 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical" href="https://ytplaylistcalculator.com/">
+    <link rel="alternate" hreflang="en" href="https://ytplaylistcalculator.com/">
+    <link rel="alternate" hreflang="tr" href="https://ytplaylistcalculator.com/tr/">
+    <link rel="alternate" hreflang="pt" href="https://ytplaylistcalculator.com/pt/">
+    <link rel="alternate" hreflang="es" href="https://ytplaylistcalculator.com/es/">
+    <link rel="alternate" hreflang="ar" href="https://ytplaylistcalculator.com/ar/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://ytplaylistcalculator.com/zh/">
+    <link rel="alternate" hreflang="fr" href="https://ytplaylistcalculator.com/fr/">
+    <link rel="alternate" hreflang="id" href="https://ytplaylistcalculator.com/id/">
+    <link rel="alternate" hreflang="ru" href="https://ytplaylistcalculator.com/ru/">
+    <link rel="alternate" hreflang="de" href="https://ytplaylistcalculator.com/de/">
+    <link rel="alternate" hreflang="x-default" href="https://ytplaylistcalculator.com/">
     <title>Playlist Length Calculator</title>
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/style.css?v=languages-10-v5">
 
     <meta name="description" content="Calculate the total duration of any YouTube playlist instantly. See how long it takes to watch at 1.25x, 1.5x, 2x speeds. Free tool for students.">
     <meta name="keywords" content="youtube playlist length calculator, youtube duration, playlist time, study tool, playlist timer, youtube süre hesaplayıcı">
@@ -39,7 +51,7 @@
     
     <link rel="apple-touch-icon" href="extension/128x128.png">    
     <script src="extension/calculation-request.js" defer></script>
-    <script src="script.js" defer></script>
+    <script src="/script.js?v=languages-10-v5" defer></script>
 </head>
 <body>
 
@@ -76,15 +88,38 @@
                 <p>Find out the total length of any YouTube playlist instantly.</p>
             </header>
 
+            <nav class="language-picker" id="languagePicker" aria-label="Language">
+                <button type="button" id="languageToggleBtn" class="language-toggle" aria-label="Language" aria-expanded="false" aria-controls="languageOptions">
+                    <svg class="language-globe" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false">
+                        <circle cx="16" cy="16" r="14"></circle>
+                        <ellipse cx="16" cy="16" rx="7" ry="14"></ellipse>
+                        <path d="M16 2v28M2 16h28M4 9c7 4 17 4 24 0M4 23c7-4 17-4 24 0"></path>
+                    </svg>
+                    <span class="language-label">Language</span>
+                </button>
+                <ul id="languageOptions" class="language-options" hidden>
+                    <li><a href="/" lang="en" hreflang="en" data-language="en" dir="auto" aria-current="page">English</a></li>
+                    <li><a href="/tr/" lang="tr" hreflang="tr" data-language="tr" dir="auto">Türkçe</a></li>
+                    <li><a href="/pt/" lang="pt" hreflang="pt" data-language="pt" dir="auto">Português</a></li>
+                    <li><a href="/es/" lang="es" hreflang="es" data-language="es" dir="auto">Español</a></li>
+                    <li><a href="/ar/" lang="ar" hreflang="ar" data-language="ar" dir="auto">العربية</a></li>
+                    <li><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans" data-language="zh" dir="auto">简体中文</a></li>
+                    <li><a href="/fr/" lang="fr" hreflang="fr" data-language="fr" dir="auto">Français</a></li>
+                    <li><a href="/id/" lang="id" hreflang="id" data-language="id" dir="auto">Bahasa Indonesia</a></li>
+                    <li><a href="/ru/" lang="ru" hreflang="ru" data-language="ru" dir="auto">Русский</a></li>
+                    <li><a href="/de/" lang="de" hreflang="de" data-language="de" dir="auto">Deutsch</a></li>
+                </ul>
+            </nav>
+
             <div class="card input-card">
                 <div class="input-group">
-                    <input type="text" id="playlistUrl" placeholder="Paste YouTube playlist link here..." autocomplete="off">
+                    <input type="text" id="playlistUrl" dir="ltr" inputmode="url" placeholder="Paste YouTube playlist link here..." autocomplete="off">
                 </div>
 
                 <div class="speed-control">
                     <div class="label-row">
                         <label for="speedRange">Playback Speed</label>
-                        <span id="speedValue" class="speed-badge" title="Click to set custom speed">
+                        <span id="speedValue" dir="ltr" class="speed-badge" title="Click to set custom speed">
                             1.00x 
                             <svg class="edit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
@@ -124,10 +159,10 @@
 
             <div class="result-card">
                 <h2>Total Duration</h2>
-                <div class="time-box">
-                    <span id="hours">00</span>h 
-                    <span id="minutes">00</span>m 
-                    <span id="seconds">00</span>s
+                <div class="time-box" dir="ltr">
+                    <span class="time-part"><span id="hours">00</span><span class="time-unit">h</span></span>
+                    <span class="time-part"><span id="minutes">00</span><span class="time-unit">m</span></span>
+                    <span class="time-part"><span id="seconds">00</span><span class="time-unit">s</span></span>
                 </div>
                 
                 <div class="meta-info">
