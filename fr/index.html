@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical" href="https://ytplaylistcalculator.com/fr/">
+    <link rel="alternate" hreflang="en" href="https://ytplaylistcalculator.com/">
+    <link rel="alternate" hreflang="tr" href="https://ytplaylistcalculator.com/tr/">
+    <link rel="alternate" hreflang="pt" href="https://ytplaylistcalculator.com/pt/">
+    <link rel="alternate" hreflang="es" href="https://ytplaylistcalculator.com/es/">
+    <link rel="alternate" hreflang="ar" href="https://ytplaylistcalculator.com/ar/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://ytplaylistcalculator.com/zh/">
+    <link rel="alternate" hreflang="fr" href="https://ytplaylistcalculator.com/fr/">
+    <link rel="alternate" hreflang="id" href="https://ytplaylistcalculator.com/id/">
+    <link rel="alternate" hreflang="ru" href="https://ytplaylistcalculator.com/ru/">
+    <link rel="alternate" hreflang="de" href="https://ytplaylistcalculator.com/de/">
+    <link rel="alternate" hreflang="x-default" href="https://ytplaylistcalculator.com/">
+    <title>Calculateur de durée de playlists YouTube</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/style.css?v=languages-10-v5">
+
+    <meta name="description" content="Calculez la durée totale des playlists YouTube. Ajustez la vitesse de lecture et consultez le temps de visionnage et l’heure de fin estimée.">
+    <meta name="keywords" content="youtube playlist length calculator, youtube duration, playlist time, study tool, playlist timer, youtube süre hesaplayıcı">
+    <meta name="author" content="Mustafa Ekinci">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:title" content="Calculateur de durée de playlists YouTube">
+    <meta property="og:description" content="Calculez la durée totale des playlists YouTube. Ajustez la vitesse de lecture et consultez le temps de visionnage et l’heure de fin estimée.">
+    <meta property="og:url" content="https://ytplaylistcalculator.com/fr/">
+    <meta property="og:type" content="website">
+
+    <meta name="google-site-verification" content="Lp6gpSLiQIL_PHr3QAKE7cXTQIEGEMHMjhuVqjvnlJU" />
+
+    <meta property="og:image" content="https://ytplaylistcalculator.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://ytplaylistcalculator.com/og-image.jpg">
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-T80R2B9N13"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-T80R2B9N13');
+    </script>
+
+    <link rel="icon" href="/favicon.png" sizes="48x48" type="image/png">
+    
+    <link rel="apple-touch-icon" href="/extension/128x128.png">    
+    <script src="/extension/calculation-request.js" defer></script>
+    <script src="/script.js?v=languages-10-v5" defer></script>
+</head>
+<body>
+
+    <main class="main-wrapper" id="mainWrapper">
+        
+        <div class="history-wrapper">
+            <button id="historyToggleBtn" class="history-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                <span>Historique</span>
+            </button>
+            
+            <div id="historyDropdown" class="history-dropdown">
+                <div class="dropdown-header">
+                    Calculs récents
+                    <span id="clearHistoryBtn" class="clear-btn">Effacer</span>
+                </div>
+                <ul id="historyList" class="history-list">
+                    <li class="empty-history">Aucun calcul récent.</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="input-section">
+            <header>
+                <h1>
+                    <a href="." class="home-link">
+                        Calculateur de durée de playlists <span class="highlight" dir="ltr">YouTube</span>
+                    </a>
+                </h1>
+                <div class="separator"></div>
+                <p>Calculez la durée totale des playlists YouTube.</p>
+            </header>
+
+            <nav class="language-picker" id="languagePicker" aria-label="Langue">
+                <button type="button" id="languageToggleBtn" class="language-toggle" aria-label="Langue" aria-expanded="false" aria-controls="languageOptions">
+                    <svg class="language-globe" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false">
+                        <circle cx="16" cy="16" r="14"></circle>
+                        <ellipse cx="16" cy="16" rx="7" ry="14"></ellipse>
+                        <path d="M16 2v28M2 16h28M4 9c7 4 17 4 24 0M4 23c7-4 17-4 24 0"></path>
+                    </svg>
+                    <span class="language-label">Langue</span>
+                </button>
+                <ul id="languageOptions" class="language-options" hidden>
+                    <li><a href="/" lang="en" hreflang="en" data-language="en" dir="auto">English</a></li>
+                    <li><a href="/tr/" lang="tr" hreflang="tr" data-language="tr" dir="auto">Türkçe</a></li>
+                    <li><a href="/pt/" lang="pt" hreflang="pt" data-language="pt" dir="auto">Português</a></li>
+                    <li><a href="/es/" lang="es" hreflang="es" data-language="es" dir="auto">Español</a></li>
+                    <li><a href="/ar/" lang="ar" hreflang="ar" data-language="ar" dir="auto">العربية</a></li>
+                    <li><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans" data-language="zh" dir="auto">简体中文</a></li>
+                    <li><a href="/fr/" lang="fr" hreflang="fr" data-language="fr" dir="auto" aria-current="page">Français</a></li>
+                    <li><a href="/id/" lang="id" hreflang="id" data-language="id" dir="auto">Bahasa Indonesia</a></li>
+                    <li><a href="/ru/" lang="ru" hreflang="ru" data-language="ru" dir="auto">Русский</a></li>
+                    <li><a href="/de/" lang="de" hreflang="de" data-language="de" dir="auto">Deutsch</a></li>
+                </ul>
+            </nav>
+
+            <div class="card input-card">
+                <div class="input-group">
+                    <input type="text" id="playlistUrl" dir="ltr" inputmode="url" placeholder="Collez le lien YouTube ici…" autocomplete="off">
+                </div>
+
+                <div class="speed-control">
+                    <div class="label-row">
+                        <label for="speedRange">Vitesse de lecture</label>
+                        <span id="speedValue" dir="ltr" class="speed-badge" title="Cliquez pour définir une vitesse personnalisée">
+                            1.00x 
+                            <svg class="edit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                                <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+                            </svg>
+                        </span>
+                    </div>
+                    
+                    <div class="range-wrapper">
+                        <input type="range" id="speedRange" min="1" max="5" step="0.25" value="1">
+                        
+                        <div class="ticks">
+                            <span style="left: 0%">1x</span>
+                            
+                            <span style="left: calc(25% + 6px)">2x</span>
+                            
+                            <span style="left: 50%">3x</span>
+                            
+                            <span style="left: calc(75% - 6px)">4x</span>
+                            
+                            <span style="left: 100%">5x</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button id="calcBtn">Calculer la durée</button>
+                <button id="cancelCalculationBtn" class="cancel-calculation" type="button" hidden>Annuler</button>
+                <p id="calculationStatus" class="calculation-status" role="status" aria-live="polite" aria-atomic="true"></p>
+            </div>
+        </div>
+
+        <div id="resultSection" class="result-section hidden">
+            
+            <div class="video-card">
+                <div id="videoPlayer" class="player-container"></div>
+            </div>
+
+            <div class="result-card">
+                <h2>Durée totale</h2>
+                <div class="time-box" dir="ltr">
+                    <span class="time-part"><span id="hours">00</span><span class="time-unit">h</span></span>
+                    <span class="time-part"><span id="minutes">00</span><span class="time-unit">min</span></span>
+                    <span class="time-part"><span id="seconds">00</span><span class="time-unit">s</span></span>
+                </div>
+                
+                <div class="meta-info">
+                    <p class="video-count">Vidéos: <span id="videoCount">--</span></p>
+                    <div class="vertical-line"></div> 
+                    <p class="avg-time">Moyenne: <span id="avgVideo">--</span></p>
+                </div>
+
+                <div class="finish-info">
+                    <span class="finish-label">🏁 Fin estimée :</span>
+                    <span id="finishTime">--:--</span>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="video-list-section" id="videoListSection">
+            <div class="list-toggle" id="listToggle">
+                <span class="toggle-text">Sélectionner les vidéos</span>
+                <span class="toggle-icon">▼</span>
+            </div>
+
+            <div class="video-list-container" id="videoListContainer">
+                <ul class="video-list" id="videoList">
+                    <li class="video-item">
+                        <input type="checkbox" checked>
+                        <img src="https://i.ytimg.com/vi/dQw4w9WgXcQ/default.jpg">
+                        <div class="video-info">
+                            <span class="v-title">Exemple de titre de vidéo</span>
+                            <span class="v-duration">12:30</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p class="copyright">
+                © 2026 <strong>ytplaylistcalculator</strong>. Tous droits réservés.
+            </p>
+            
+            <div class="footer-links">
+                <span class="built-by">
+                    Créé par <a href="https://www.linkedin.com/in/ekincimustafa/" target="_blank" rel="noopener">Mustafa Ekinci</a>
+                </span>
+                
+                <span class="separator-dot">•</span>
+
+                <a href="https://github.com/ekincimustafa/playlist-calculator" target="_blank" rel="noopener" class="github-link">
+                    <svg height="20" width="20" viewBox="0 0 16 16" fill="currentColor">
+                        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+                    </svg>
+                    Code source
+                </a>
+                
+                <span class="separator-dot">•</span>
+
+                <a href="#" class="privacy-link" onclick="alert(&quot;Confidentialité : Les calculs récents sont enregistrés dans ce navigateur. Pour les supprimer, cliquez sur Effacer dans le menu Historique. Les identifiants des vidéos et playlists sont envoyés à notre serveur et à YouTube pour récupérer leurs informations. Les informations obtenues peuvent être mises en cache dans la mémoire du serveur pendant 5 minutes au maximum. Ce site utilise Google Analytics et charge du contenu de Google et YouTube, notamment des polices, miniatures et vidéos intégrées. Ces services et nos hébergeurs reçoivent des informations de connexion, comme votre adresse IP et les informations du navigateur. Les services Google sont soumis à la politique https://policies.google.com/privacy.&quot;); return false;">Confidentialité</a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://chromewebstore.google.com/detail/ecdjlbdgjnlmjhmdllgnfakocdcpaieg" id="extensionPromoBtn" class="extension-promo" target="_blank" title="Installez notre extension Chrome">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a2 2 0 0 1 2 2v1h5a2 2 0 0 1 2 2v5h-1a2 2 0 0 0 0 4h1v5a2 2 0 0 1-2 2h-5v-1a2 2 0 0 0-4 0v1H5a2 2 0 0 1-2-2v-5h1a2 2 0 0 0 0-4H3V7a2 2 0 0 1 2-2h5V4a2 2 0 0 1 2-2z"></path>
+            </svg>
+            <span>Extension</span>
+        </a>
+</body>
+</html>
